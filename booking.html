@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Booking | Ritesh Photo Studio</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; background: #111; color: #fff; }
+    header, footer { background: #000; text-align: center; padding: 22px; }
+    header { border-bottom: 3px solid gold; }
+    footer { border-top: 2px solid gold; }
+    h1, h2 { color: gold; }
+    nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; background: #1a1a1a; padding: 12px; }
+    nav a { color: #fff; text-decoration: none; margin: 0 10px; }
+    nav a:hover { color: gold; }
+    main { max-width: 850px; margin: 0 auto; padding: 40px 20px; }
+    form { background: #222; border: 1px solid gold; border-radius: 10px; padding: 24px; }
+    label { display: block; margin: 14px 0 8px; font-weight: bold; }
+    input, select, textarea { box-sizing: border-box; width: 100%; padding: 12px; border: 1px solid #555; border-radius: 6px; background: #111; color: #fff; font: inherit; }
+    textarea { min-height: 110px; resize: vertical; }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .payment { margin: 18px 0; padding: 16px; border: 1px solid #555; border-radius: 8px; background: #111; }
+    button { width: 100%; padding: 13px; background: gold; border: none; border-radius: 6px; color: #111; font-weight: bold; cursor: pointer; font: inherit; }
+    .message { display: none; margin-top: 14px; padding: 12px; background: #143d22; color: #d9ffe4; border-radius: 6px; text-align: center; }
+    @media (max-width: 700px) { .row { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header><h1>Ritesh Photo Studio</h1><p>Book Your Photography Service</p></header>
+  <nav>
+    <a href="ritesh-photo-studio.html">Home</a>
+    <a href="ritesh-photo-studio.html#services">Services</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="packages.html">Packages</a>
+    <a href="booking.html">Booking</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <main>
+    <h2>Booking Form</h2>
+    <form id="bookingPageForm">
+      <label for="service">Select Service</label>
+      <select id="service" required>
+        <option>Wedding Photography</option>
+        <option>Event Coverage</option>
+        <option>Portrait Shoots</option>
+        <option>Photo Editing</option>
+      </select>
+      <div class="row">
+        <div><label for="name">Your Name</label><input id="name" type="text" required></div>
+        <div><label for="phone">Phone Number</label><input id="phone" type="tel" required></div>
+      </div>
+      <div class="row">
+        <div><label for="date">Date</label><input id="date" type="date" required></div>
+        <div><label for="location">Location</label><input id="location" type="text" required></div>
+      </div>
+      <label for="details">Details</label>
+      <textarea id="details" placeholder="Tell us your timings, location, and package needs"></textarea>
+      <div class="payment">
+        <strong>Payment number:</strong> 9220625991<br>
+        Google Pay, PhonePe, Paytm, or Cash accepted.
+      </div>
+      <button type="submit">Send Booking Request</button>
+      <p class="message" id="bookingMessage">Thank you! Your booking request is ready. Ritesh Photo Studio will contact you soon.</p>
+    </form>
+  </main>
+  <footer><p>© 2026 Ritesh Photo Studio | Phone: +91 920625991</p></footer>
+  <script>
+    document.getElementById("bookingPageForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+      document.getElementById("bookingMessage").style.display = "block";
+      this.reset();
+    });
+  </script>
+</body>
+</html>

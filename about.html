@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | Ritesh Photo Studio</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; background: #111; color: #fff; }
+    header, footer { background: #000; text-align: center; padding: 22px; border-color: gold; }
+    header { border-bottom: 3px solid gold; }
+    footer { border-top: 2px solid gold; }
+    h1, h2 { color: gold; }
+    nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; background: #1a1a1a; padding: 12px; }
+    nav a { color: #fff; text-decoration: none; margin: 0 10px; }
+    nav a:hover { color: gold; }
+    .hero { padding: 90px 20px; text-align: center; background: linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.65)), url("https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1400&q=80") center/cover; }
+    .hero h1 { font-size: 42px; margin: 0; text-shadow: 2px 2px 5px #000; }
+    main { max-width: 1000px; margin: 0 auto; padding: 40px 20px; }
+    .content { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: center; }
+    .content img { width: 100%; height: 360px; object-fit: cover; border: 2px solid gold; border-radius: 10px; }
+    p { color: #ddd; line-height: 1.7; }
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin-top: 30px; }
+    .feature { background: #222; border: 1px solid gold; border-radius: 10px; padding: 20px; text-align: center; font-weight: bold; }
+    .button { display: inline-block; margin-top: 20px; padding: 12px 20px; background: gold; color: #111; text-decoration: none; border-radius: 6px; font-weight: bold; }
+    @media (max-width: 750px) { .content { grid-template-columns: 1fr; } .hero h1 { font-size: 32px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Ritesh Photo Studio</h1>
+    <p>Capture Your Best Moments Forever 📸</p>
+  </header>
+  <nav>
+    <a href="ritesh-photo-studio.html">Home</a>
+    <a href="ritesh-photo-studio.html#services">Services</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="packages.html">Packages</a>
+    <a href="booking.html">Booking</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <section class="hero">
+    <h1>About Ritesh Photo Studio</h1>
+  </section>
+  <main>
+    <div class="content">
+      <div>
+        <h2>Creative Photography For Every Occasion</h2>
+        <p>Ritesh Photo Studio captures weddings, events, portraits, and edited albums with care, style, and attention to detail.</p>
+        <p>From candid wedding memories to clean professional portraits, we focus on natural moments, good lighting, and polished final photos.</p>
+        <a class="button" href="booking.html">Book a Shoot</a>
+      </div>
+      <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=80" alt="Camera setup">
+    </div>
+    <div class="features">
+      <div class="feature">Wedding Shoots</div>
+      <div class="feature">Event Coverage</div>
+      <div class="feature">Portrait Sessions</div>
+      <div class="feature">Photo Editing</div>
+    </div>
+  </main>
+  <footer>
+    <p>© 2026 Ritesh Photo Studio | Phone: +91 920625991</p>
+  </footer>
+</body>
+</html>

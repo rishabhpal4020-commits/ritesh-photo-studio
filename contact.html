@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Ritesh Photo Studio</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; background: #111; color: #fff; }
+    header, footer { background: #000; text-align: center; padding: 22px; }
+    header { border-bottom: 3px solid gold; }
+    footer { border-top: 2px solid gold; }
+    h1, h2 { color: gold; }
+    nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; background: #1a1a1a; padding: 12px; }
+    nav a { color: #fff; text-decoration: none; margin: 0 10px; }
+    nav a:hover { color: gold; }
+    main { max-width: 900px; margin: 0 auto; padding: 40px 20px; text-align: center; }
+    .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; margin-top: 24px; }
+    .card { background: #222; border: 1px solid gold; border-radius: 10px; padding: 22px; }
+    .card strong { color: gold; display: block; margin-bottom: 8px; }
+    a { color: gold; }
+    form { margin-top: 28px; background: #222; border: 1px solid #555; border-radius: 10px; padding: 22px; text-align: left; }
+    label { display: block; margin: 12px 0 8px; font-weight: bold; }
+    input, textarea { box-sizing: border-box; width: 100%; padding: 12px; border: 1px solid #555; border-radius: 6px; background: #111; color: #fff; font: inherit; }
+    textarea { min-height: 110px; resize: vertical; }
+    button { margin-top: 14px; width: 100%; padding: 13px; background: gold; border: none; border-radius: 6px; color: #111; font-weight: bold; cursor: pointer; font: inherit; }
+    .message { display: none; margin-top: 14px; padding: 12px; background: #143d22; color: #d9ffe4; border-radius: 6px; text-align: center; }
+  </style>
+</head>
+<body>
+  <header><h1>Ritesh Photo Studio</h1><p>Contact Us</p></header>
+  <nav>
+    <a href="ritesh-photo-studio.html">Home</a>
+    <a href="ritesh-photo-studio.html#services">Services</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="packages.html">Packages</a>
+    <a href="booking.html">Booking</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <main>
+    <h2>Get In Touch</h2>
+    <div class="contact-grid">
+      <div class="card"><strong>Phone</strong>+91 920625991</div>
+      <div class="card"><strong>Payment</strong>9220625991</div>
+      <div class="card"><strong>Email</strong>riteshphotostudio@gmail.com</div>
+      <div class="card"><strong>Location</strong>Your City Studio</div>
+    </div>
+    <form id="contactForm">
+      <label for="name">Your Name</label>
+      <input id="name" type="text" required>
+      <label for="phone">Phone Number</label>
+      <input id="phone" type="tel" required>
+      <label for="message">Message</label>
+      <textarea id="message" placeholder="Write your message"></textarea>
+      <button type="submit">Send Message</button>
+      <p class="message" id="contactMessage">Thank you! Your message is ready. We will contact you soon.</p>
+    </form>
+  </main>
+  <footer><p>© 2026 Ritesh Photo Studio | All Rights Reserved</p></footer>
+  <script>
+    document.getElementById("contactForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+      document.getElementById("contactMessage").style.display = "block";
+      this.reset();
+    });
+  </script>
+</body>
+</html>
